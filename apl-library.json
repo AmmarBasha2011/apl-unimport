@@ -1,0 +1,20 @@
+{
+  "name": "unimport",
+  "package": "unimport",
+  "version": "1.0.0",
+  "title": "مكتبة unimport للغة APL",
+  "description": "مكتبة unimport للغة APL. كلمات عربية للغة APL تلف حزمة unimport.",
+  "entry": "unimport_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "unimport"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unimport"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unimport"
+}
